@@ -1,6 +1,6 @@
 # Open-Source AI Hiring Assistant (RAG)
 
-An intelligent recruiting companion that uses Retrieval-Augmented Generation (RAG) to cross-reference and evaluate a candidate's resume against a targeted job specification. Powered by Streamlit, LangChain, ChromaDB, and Gemini 2.5 Flash.
+An intelligent recruiting companion that uses Retrieval-Augmented Generation (RAG) to cross-reference and evaluate a candidate's resume against a targeted job specification. Powered by Streamlit, LangChain, ChromaDB, and Gemini 3.5 Flash.
 
 ## Setup Instructions
 
