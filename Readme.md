@@ -5,7 +5,7 @@ An intelligent recruiting companion that uses Retrieval-Augmented Generation (RA
 ## Setup Instructions
 
 ### 1. Prerequisites
-Ensure you have Python 3.10+ installed on your machine.
+Ensure you have Python 3.10+, LangChain, and Streamlit installed on your machine.
 
 ### 2. Clone and Navigate
 ```bash
